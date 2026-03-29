@@ -1,0 +1,35 @@
+<!DOCTYPE html PUBLIC "-//HbbTV//1.1.1//EN" "http://www.hbbtv.org/dtd/HbbTV-1.1.1.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+	<head>
+		<meta http-equiv="Content-Type" content="application/vnd.hbbtv.xhtml+xml; utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>HbbTV App</title>
+		<link rel="stylesheet" href="/css/style.css" />
+		<link rel="stylesheet" href="/css/menu.css" />
+		<link rel="stylesheet" href="/css/search.css" />
+		<link rel="stylesheet" href="/css/epg.css" />
+		<link rel="stylesheet" href="/css/modal.css" />
+		<script src="/js/data.js"></script>
+		<script src="/js/epgData.js"></script>
+		<script src="/js/global-variables.js"></script>
+		<script src="/js/yellow-button.js"></script>
+		<script src="/js/blue-button.js"></script>
+		<script src="/js/index.js"></script>
+		<script src="/js/navigation.js"></script>
+	</head>
+
+	<body tabindex="0">
+		<div>
+			<object type="application/oipfApplicationManager" id="applicationManager"></object>
+		</div>
+		<div class="safe_area" id="app_area">
+			<div class="main-content-viewport">
+				<div class="menu"></div>
+				<div class="search"></div>
+				<div class="epg"></div>
+			</div>
+		</div>
+		<img class="logo" src="/assets/Logo.svg" alt="" />
+		<div class="red_button_style" id="red_button_notification_field"></div>
+	</body>
+</html>
